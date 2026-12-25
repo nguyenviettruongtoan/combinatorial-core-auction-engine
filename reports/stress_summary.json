@@ -1,0 +1,946 @@
+{
+  "complementarity": [
+    {
+      "alpha": 0.0,
+      "mechanism": "VCG",
+      "revenue_pct_mean": 27.800464545332982,
+      "revenue_pct_ci_low": 26.732180248619272,
+      "revenue_pct_ci_high": 28.885887718459074,
+      "vcg_core_viol_pct": 20.155275876568243,
+      "core_regret_pct": 15.501692410659459,
+      "fp_regret_pct": 62.61388359961203
+    },
+    {
+      "alpha": 0.0,
+      "mechanism": "MRC_Core",
+      "revenue_pct_mean": 47.955740421901226,
+      "revenue_pct_ci_low": 47.07159158792664,
+      "revenue_pct_ci_high": 48.844133083887264,
+      "vcg_core_viol_pct": 20.155275876568243,
+      "core_regret_pct": 15.501692410659459,
+      "fp_regret_pct": 62.61388359961203
+    },
+    {
+      "alpha": 0.0,
+      "mechanism": "NearestVCG_Core",
+      "revenue_pct_mean": 47.955740421901254,
+      "revenue_pct_ci_low": 47.07159158792667,
+      "revenue_pct_ci_high": 48.84413308388727,
+      "vcg_core_viol_pct": 20.155275876568243,
+      "core_regret_pct": 15.501692410659459,
+      "fp_regret_pct": 62.61388359961203
+    },
+    {
+      "alpha": 0.0,
+      "mechanism": "FirstPrice_Truth",
+      "revenue_pct_mean": 100.0,
+      "revenue_pct_ci_low": 100.0,
+      "revenue_pct_ci_high": 100.0,
+      "vcg_core_viol_pct": 20.155275876568243,
+      "core_regret_pct": 15.501692410659459,
+      "fp_regret_pct": 62.61388359961203
+    },
+    {
+      "alpha": 0.0,
+      "mechanism": "NearestVCG_BR_Eq",
+      "revenue_pct_mean": 34.24957162757023,
+      "revenue_pct_ci_low": 33.67510302051607,
+      "revenue_pct_ci_high": 34.86292002154704,
+      "vcg_core_viol_pct": 20.155275876568243,
+      "core_regret_pct": 15.501692410659459,
+      "fp_regret_pct": 62.61388359961203
+    },
+    {
+      "alpha": 0.0,
+      "mechanism": "FirstPrice_BR_Eq",
+      "revenue_pct_mean": 35.10288207929237,
+      "revenue_pct_ci_low": 34.73647986837716,
+      "revenue_pct_ci_high": 35.56313709181257,
+      "vcg_core_viol_pct": 20.155275876568243,
+      "core_regret_pct": 15.501692410659459,
+      "fp_regret_pct": 62.61388359961203
+    },
+    {
+      "alpha": 0.2,
+      "mechanism": "VCG",
+      "revenue_pct_mean": 27.973505178126047,
+      "revenue_pct_ci_low": 26.784629465470005,
+      "revenue_pct_ci_high": 29.14680497091989,
+      "vcg_core_viol_pct": 26.348557962356402,
+      "core_regret_pct": 18.35643536921418,
+      "fp_regret_pct": 57.579678963945035
+    },
+    {
+      "alpha": 0.2,
+      "mechanism": "MRC_Core",
+      "revenue_pct_mean": 54.32206314048245,
+      "revenue_pct_ci_low": 53.05763094499699,
+      "revenue_pct_ci_high": 55.54144851463822,
+      "vcg_core_viol_pct": 26.348557962356402,
+      "core_regret_pct": 18.35643536921418,
+      "fp_regret_pct": 57.579678963945035
+    },
+    {
+      "alpha": 0.2,
+      "mechanism": "NearestVCG_Core",
+      "revenue_pct_mean": 54.322063140482406,
+      "revenue_pct_ci_low": 53.05763094499701,
+      "revenue_pct_ci_high": 55.541448514638105,
+      "vcg_core_viol_pct": 26.348557962356402,
+      "core_regret_pct": 18.35643536921418,
+      "fp_regret_pct": 57.579678963945035
+    },
+    {
+      "alpha": 0.2,
+      "mechanism": "FirstPrice_Truth",
+      "revenue_pct_mean": 100.0,
+      "revenue_pct_ci_low": 100.0,
+      "revenue_pct_ci_high": 100.0,
+      "vcg_core_viol_pct": 26.348557962356402,
+      "core_regret_pct": 18.35643536921418,
+      "fp_regret_pct": 57.579678963945035
+    },
+    {
+      "alpha": 0.2,
+      "mechanism": "NearestVCG_BR_Eq",
+      "revenue_pct_mean": 35.23016778437233,
+      "revenue_pct_ci_low": 34.72416864051701,
+      "revenue_pct_ci_high": 35.778797678828816,
+      "vcg_core_viol_pct": 26.348557962356402,
+      "core_regret_pct": 18.35643536921418,
+      "fp_regret_pct": 57.579678963945035
+    },
+    {
+      "alpha": 0.2,
+      "mechanism": "FirstPrice_BR_Eq",
+      "revenue_pct_mean": 35.98015542984676,
+      "revenue_pct_ci_low": 35.21774686792434,
+      "revenue_pct_ci_high": 36.74701581535506,
+      "vcg_core_viol_pct": 26.348557962356402,
+      "core_regret_pct": 18.35643536921418,
+      "fp_regret_pct": 57.579678963945035
+    },
+    {
+      "alpha": 0.4,
+      "mechanism": "VCG",
+      "revenue_pct_mean": 30.73204791585068,
+      "revenue_pct_ci_low": 28.911635694544547,
+      "revenue_pct_ci_high": 32.591325421977515,
+      "vcg_core_viol_pct": 33.295564471724774,
+      "core_regret_pct": 27.52923361301135,
+      "fp_regret_pct": 57.5
+    },
+    {
+      "alpha": 0.4,
+      "mechanism": "MRC_Core",
+      "revenue_pct_mean": 64.02761238757545,
+      "revenue_pct_ci_low": 62.62365054513825,
+      "revenue_pct_ci_high": 65.43505852762242,
+      "vcg_core_viol_pct": 33.295564471724774,
+      "core_regret_pct": 27.52923361301135,
+      "fp_regret_pct": 57.5
+    },
+    {
+      "alpha": 0.4,
+      "mechanism": "NearestVCG_Core",
+      "revenue_pct_mean": 64.0276123875755,
+      "revenue_pct_ci_low": 62.62365054513852,
+      "revenue_pct_ci_high": 65.43505852762252,
+      "vcg_core_viol_pct": 33.295564471724774,
+      "core_regret_pct": 27.52923361301135,
+      "fp_regret_pct": 57.5
+    },
+    {
+      "alpha": 0.4,
+      "mechanism": "FirstPrice_Truth",
+      "revenue_pct_mean": 100.0,
+      "revenue_pct_ci_low": 100.0,
+      "revenue_pct_ci_high": 100.0,
+      "vcg_core_viol_pct": 33.295564471724774,
+      "core_regret_pct": 27.52923361301135,
+      "fp_regret_pct": 57.5
+    },
+    {
+      "alpha": 0.4,
+      "mechanism": "NearestVCG_BR_Eq",
+      "revenue_pct_mean": 46.353554659308735,
+      "revenue_pct_ci_low": 41.10871109904679,
+      "revenue_pct_ci_high": 51.902778664794624,
+      "vcg_core_viol_pct": 33.295564471724774,
+      "core_regret_pct": 27.52923361301135,
+      "fp_regret_pct": 57.5
+    },
+    {
+      "alpha": 0.4,
+      "mechanism": "FirstPrice_BR_Eq",
+      "revenue_pct_mean": 40.546048067719184,
+      "revenue_pct_ci_low": 38.008752997932476,
+      "revenue_pct_ci_high": 44.274839344088605,
+      "vcg_core_viol_pct": 33.295564471724774,
+      "core_regret_pct": 27.52923361301135,
+      "fp_regret_pct": 57.5
+    },
+    {
+      "alpha": 0.6,
+      "mechanism": "VCG",
+      "revenue_pct_mean": 45.7268420724441,
+      "revenue_pct_ci_low": 43.61601957667848,
+      "revenue_pct_ci_high": 47.916264809248375,
+      "vcg_core_viol_pct": 27.136578963777946,
+      "core_regret_pct": 23.750000000000355,
+      "fp_regret_pct": 47.5
+    },
+    {
+      "alpha": 0.6,
+      "mechanism": "MRC_Core",
+      "revenue_pct_mean": 72.86342103622206,
+      "revenue_pct_ci_low": 71.80800978833923,
+      "revenue_pct_ci_high": 73.95813240462418,
+      "vcg_core_viol_pct": 27.136578963777946,
+      "core_regret_pct": 23.750000000000355,
+      "fp_regret_pct": 47.5
+    },
+    {
+      "alpha": 0.6,
+      "mechanism": "NearestVCG_Core",
+      "revenue_pct_mean": 72.86342103622228,
+      "revenue_pct_ci_low": 71.80800978833946,
+      "revenue_pct_ci_high": 73.9581324046243,
+      "vcg_core_viol_pct": 27.136578963777946,
+      "core_regret_pct": 23.750000000000355,
+      "fp_regret_pct": 47.5
+    },
+    {
+      "alpha": 0.6,
+      "mechanism": "FirstPrice_Truth",
+      "revenue_pct_mean": 100.0,
+      "revenue_pct_ci_low": 100.0,
+      "revenue_pct_ci_high": 100.0,
+      "vcg_core_viol_pct": 27.136578963777946,
+      "core_regret_pct": 23.750000000000355,
+      "fp_regret_pct": 47.5
+    },
+    {
+      "alpha": 0.6,
+      "mechanism": "NearestVCG_BR_Eq",
+      "revenue_pct_mean": 50.434055498397704,
+      "revenue_pct_ci_low": 45.7924648017723,
+      "revenue_pct_ci_high": 54.78793133576421,
+      "vcg_core_viol_pct": 27.136578963777946,
+      "core_regret_pct": 23.750000000000355,
+      "fp_regret_pct": 47.5
+    },
+    {
+      "alpha": 0.6,
+      "mechanism": "FirstPrice_BR_Eq",
+      "revenue_pct_mean": 50.616237771811925,
+      "revenue_pct_ci_low": 45.54787944859791,
+      "revenue_pct_ci_high": 56.829409815244986,
+      "vcg_core_viol_pct": 27.136578963777946,
+      "core_regret_pct": 23.750000000000355,
+      "fp_regret_pct": 47.5
+    },
+    {
+      "alpha": 0.8,
+      "mechanism": "VCG",
+      "revenue_pct_mean": 58.055269329716744,
+      "revenue_pct_ci_low": 55.44095165122552,
+      "revenue_pct_ci_high": 60.748740306408784,
+      "vcg_core_viol_pct": 20.972365335141628,
+      "core_regret_pct": 18.102558563588133,
+      "fp_regret_pct": 36.2051171271763
+    },
+    {
+      "alpha": 0.8,
+      "mechanism": "MRC_Core",
+      "revenue_pct_mean": 79.02763466485837,
+      "revenue_pct_ci_low": 77.72047582561275,
+      "revenue_pct_ci_high": 80.37437015320438,
+      "vcg_core_viol_pct": 20.972365335141628,
+      "core_regret_pct": 18.102558563588133,
+      "fp_regret_pct": 36.2051171271763
+    },
+    {
+      "alpha": 0.8,
+      "mechanism": "NearestVCG_Core",
+      "revenue_pct_mean": 79.02763466485834,
+      "revenue_pct_ci_low": 77.72047582561272,
+      "revenue_pct_ci_high": 80.3743701532043,
+      "vcg_core_viol_pct": 20.972365335141628,
+      "core_regret_pct": 18.102558563588133,
+      "fp_regret_pct": 36.2051171271763
+    },
+    {
+      "alpha": 0.8,
+      "mechanism": "FirstPrice_Truth",
+      "revenue_pct_mean": 100.0,
+      "revenue_pct_ci_low": 100.0,
+      "revenue_pct_ci_high": 100.0,
+      "vcg_core_viol_pct": 20.972365335141628,
+      "core_regret_pct": 18.102558563588133,
+      "fp_regret_pct": 36.2051171271763
+    },
+    {
+      "alpha": 0.8,
+      "mechanism": "NearestVCG_BR_Eq",
+      "revenue_pct_mean": 62.16858276771687,
+      "revenue_pct_ci_low": 56.090446237525995,
+      "revenue_pct_ci_high": 67.71425976476075,
+      "vcg_core_viol_pct": 20.972365335141628,
+      "core_regret_pct": 18.102558563588133,
+      "fp_regret_pct": 36.2051171271763
+    },
+    {
+      "alpha": 0.8,
+      "mechanism": "FirstPrice_BR_Eq",
+      "revenue_pct_mean": 47.32487274194661,
+      "revenue_pct_ci_low": 45.95191711516427,
+      "revenue_pct_ci_high": 48.78266872088256,
+      "vcg_core_viol_pct": 20.972365335141628,
+      "core_regret_pct": 18.102558563588133,
+      "fp_regret_pct": 36.2051171271763
+    },
+    {
+      "alpha": 1.0,
+      "mechanism": "VCG",
+      "revenue_pct_mean": 75.69386173417904,
+      "revenue_pct_ci_low": 73.51788011343727,
+      "revenue_pct_ci_high": 77.99135705981722,
+      "vcg_core_viol_pct": 12.15306913291049,
+      "core_regret_pct": 9.522051283317559,
+      "fp_regret_pct": 19.044102566635132
+    },
+    {
+      "alpha": 1.0,
+      "mechanism": "MRC_Core",
+      "revenue_pct_mean": 87.8469308670895,
+      "revenue_pct_ci_low": 86.75894005671864,
+      "revenue_pct_ci_high": 88.99567852990859,
+      "vcg_core_viol_pct": 12.15306913291049,
+      "core_regret_pct": 9.522051283317559,
+      "fp_regret_pct": 19.044102566635132
+    },
+    {
+      "alpha": 1.0,
+      "mechanism": "NearestVCG_Core",
+      "revenue_pct_mean": 87.8469308670895,
+      "revenue_pct_ci_low": 86.75894005671864,
+      "revenue_pct_ci_high": 88.99567852990859,
+      "vcg_core_viol_pct": 12.15306913291049,
+      "core_regret_pct": 9.522051283317559,
+      "fp_regret_pct": 19.044102566635132
+    },
+    {
+      "alpha": 1.0,
+      "mechanism": "FirstPrice_Truth",
+      "revenue_pct_mean": 100.0,
+      "revenue_pct_ci_low": 100.0,
+      "revenue_pct_ci_high": 100.0,
+      "vcg_core_viol_pct": 12.15306913291049,
+      "core_regret_pct": 9.522051283317559,
+      "fp_regret_pct": 19.044102566635132
+    },
+    {
+      "alpha": 1.0,
+      "mechanism": "NearestVCG_BR_Eq",
+      "revenue_pct_mean": 58.00849908660596,
+      "revenue_pct_ci_low": 52.97043849524385,
+      "revenue_pct_ci_high": 62.80114469927533,
+      "vcg_core_viol_pct": 12.15306913291049,
+      "core_regret_pct": 9.522051283317559,
+      "fp_regret_pct": 19.044102566635132
+    },
+    {
+      "alpha": 1.0,
+      "mechanism": "FirstPrice_BR_Eq",
+      "revenue_pct_mean": 51.91130764679002,
+      "revenue_pct_ci_low": 51.18216139151328,
+      "revenue_pct_ci_high": 52.639871099285294,
+      "vcg_core_viol_pct": 12.15306913291049,
+      "core_regret_pct": 9.522051283317559,
+      "fp_regret_pct": 19.044102566635132
+    },
+    {
+      "alpha": 1.2,
+      "mechanism": "VCG",
+      "revenue_pct_mean": 93.63102848599935,
+      "revenue_pct_ci_low": 90.89066989341532,
+      "revenue_pct_ci_high": 96.18994312339848,
+      "vcg_core_viol_pct": 3.075923725950787,
+      "core_regret_pct": 2.493727423932168,
+      "fp_regret_pct": 4.987454847864338
+    },
+    {
+      "alpha": 1.2,
+      "mechanism": "MRC_Core",
+      "revenue_pct_mean": 96.70695221195015,
+      "revenue_pct_ci_low": 95.35743949070152,
+      "revenue_pct_ci_high": 97.95450692488532,
+      "vcg_core_viol_pct": 3.075923725950787,
+      "core_regret_pct": 2.493727423932168,
+      "fp_regret_pct": 4.987454847864338
+    },
+    {
+      "alpha": 1.2,
+      "mechanism": "NearestVCG_Core",
+      "revenue_pct_mean": 96.70695221195015,
+      "revenue_pct_ci_low": 95.35743949070152,
+      "revenue_pct_ci_high": 97.95450692488534,
+      "vcg_core_viol_pct": 3.075923725950787,
+      "core_regret_pct": 2.493727423932168,
+      "fp_regret_pct": 4.987454847864338
+    },
+    {
+      "alpha": 1.2,
+      "mechanism": "FirstPrice_Truth",
+      "revenue_pct_mean": 100.0,
+      "revenue_pct_ci_low": 100.0,
+      "revenue_pct_ci_high": 100.0,
+      "vcg_core_viol_pct": 3.075923725950787,
+      "core_regret_pct": 2.493727423932168,
+      "fp_regret_pct": 4.987454847864338
+    },
+    {
+      "alpha": 1.2,
+      "mechanism": "NearestVCG_BR_Eq",
+      "revenue_pct_mean": 54.60095313607145,
+      "revenue_pct_ci_low": 51.725568955184656,
+      "revenue_pct_ci_high": 57.834626705010415,
+      "vcg_core_viol_pct": 3.075923725950787,
+      "core_regret_pct": 2.493727423932168,
+      "fp_regret_pct": 4.987454847864338
+    },
+    {
+      "alpha": 1.2,
+      "mechanism": "FirstPrice_BR_Eq",
+      "revenue_pct_mean": 55.902226830386525,
+      "revenue_pct_ci_low": 52.59223703862095,
+      "revenue_pct_ci_high": 60.08510053540246,
+      "vcg_core_viol_pct": 3.075923725950787,
+      "core_regret_pct": 2.493727423932168,
+      "fp_regret_pct": 4.987454847864338
+    }
+  ],
+  "shill_bidding": [
+    {
+      "shill_splits": 0,
+      "mechanism": "VCG",
+      "revenue_pct_clean_welfare": 77.19377511836396,
+      "revenue_ci_low": 70.02421330440824,
+      "revenue_ci_high": 84.02478835892346,
+      "revenue_delta_vs_clean_pct": 0.0
+    },
+    {
+      "shill_splits": 0,
+      "mechanism": "NearestVCG_Core",
+      "revenue_pct_clean_welfare": 79.2003217533406,
+      "revenue_ci_low": 71.54768145844633,
+      "revenue_ci_high": 86.19945600459857,
+      "revenue_delta_vs_clean_pct": 0.0
+    },
+    {
+      "shill_splits": 0,
+      "mechanism": "MRC_Core",
+      "revenue_pct_clean_welfare": 79.2003214828425,
+      "revenue_ci_low": 71.54768109111951,
+      "revenue_ci_high": 86.19945582802909,
+      "revenue_delta_vs_clean_pct": 0.0
+    },
+    {
+      "shill_splits": 0,
+      "mechanism": "LearnedAMA",
+      "revenue_pct_clean_welfare": 77.7343020464056,
+      "revenue_ci_low": 70.15598029379454,
+      "revenue_ci_high": 84.84502205818802,
+      "revenue_delta_vs_clean_pct": 0.0
+    },
+    {
+      "shill_splits": 2,
+      "mechanism": "VCG",
+      "revenue_pct_clean_welfare": 93.55844849788538,
+      "revenue_ci_low": 91.12436476386392,
+      "revenue_ci_high": 96.23829424374095,
+      "revenue_delta_vs_clean_pct": 27.78609038078738
+    },
+    {
+      "shill_splits": 2,
+      "mechanism": "NearestVCG_Core",
+      "revenue_pct_clean_welfare": 99.6558096292323,
+      "revenue_ci_low": 97.62976502834596,
+      "revenue_ci_high": 101.66758408316852,
+      "revenue_delta_vs_clean_pct": 32.891957956304125
+    },
+    {
+      "shill_splits": 2,
+      "mechanism": "MRC_Core",
+      "revenue_pct_clean_welfare": 99.65580946498166,
+      "revenue_ci_low": 97.62976486820138,
+      "revenue_ci_high": 101.66758391481113,
+      "revenue_delta_vs_clean_pct": 32.89195818699125
+    },
+    {
+      "shill_splits": 2,
+      "mechanism": "LearnedAMA",
+      "revenue_pct_clean_welfare": 93.94257546928205,
+      "revenue_ci_low": 91.27834583203787,
+      "revenue_ci_high": 97.14189675035621,
+      "revenue_delta_vs_clean_pct": 28.803732669832414
+    },
+    {
+      "shill_splits": 3,
+      "mechanism": "VCG",
+      "revenue_pct_clean_welfare": 89.33101093149307,
+      "revenue_ci_low": 86.72389722892787,
+      "revenue_ci_high": 92.12915826031858,
+      "revenue_delta_vs_clean_pct": 22.296254301863208
+    },
+    {
+      "shill_splits": 3,
+      "mechanism": "NearestVCG_Core",
+      "revenue_pct_clean_welfare": 98.24359403155037,
+      "revenue_ci_low": 95.72346919689323,
+      "revenue_ci_high": 100.56156892189118,
+      "revenue_delta_vs_clean_pct": 30.90214982710276
+    },
+    {
+      "shill_splits": 3,
+      "mechanism": "MRC_Core",
+      "revenue_pct_clean_welfare": 98.24359362205668,
+      "revenue_ci_low": 95.72346907283512,
+      "revenue_ci_high": 100.56156891883538,
+      "revenue_delta_vs_clean_pct": 30.90214958196186
+    },
+    {
+      "shill_splits": 3,
+      "mechanism": "LearnedAMA",
+      "revenue_pct_clean_welfare": 89.71513790288971,
+      "revenue_ci_low": 86.79563734893092,
+      "revenue_ci_high": 92.89486272427031,
+      "revenue_delta_vs_clean_pct": 23.309644459806965
+    }
+  ],
+  "ood_shift": [
+    {
+      "scenario": "in_dist_gpu",
+      "mechanism": "VCG",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 78.88289802846255,
+      "revenue_pct_ci_low": 74.02533941396204,
+      "revenue_pct_ci_high": 83.82282126096904,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "in_dist_gpu",
+      "mechanism": "NearestVCG_Core",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 83.73265682339546,
+      "revenue_pct_ci_low": 79.82941585648774,
+      "revenue_pct_ci_high": 87.65965247554618,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "in_dist_gpu",
+      "mechanism": "VCG_Reserve_HGB",
+      "welfare_pct_mean": 98.57648368686958,
+      "welfare_pct_ci_low": 97.33071521441504,
+      "welfare_pct_ci_high": 99.55924915295923,
+      "revenue_pct_mean": 78.23772008755645,
+      "revenue_pct_ci_low": 73.93399206544034,
+      "revenue_pct_ci_high": 82.43802401784158,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "in_dist_gpu",
+      "mechanism": "LearnedAMA",
+      "welfare_pct_mean": 96.85850447848455,
+      "welfare_pct_ci_low": 95.15341981539069,
+      "welfare_pct_ci_high": 98.40160165422687,
+      "revenue_pct_mean": 78.9537465695561,
+      "revenue_pct_ci_low": 75.78600649635027,
+      "revenue_pct_ci_high": 82.18477372870295,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "demand_crash_0.5x",
+      "mechanism": "VCG",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 70.77490920679158,
+      "revenue_pct_ci_low": 64.56174418890552,
+      "revenue_pct_ci_high": 76.49552060432495,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "demand_crash_0.5x",
+      "mechanism": "NearestVCG_Core",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 76.63080551862714,
+      "revenue_pct_ci_low": 70.71161416252475,
+      "revenue_pct_ci_high": 81.76251797533143,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "demand_crash_0.5x",
+      "mechanism": "VCG_Reserve_HGB",
+      "welfare_pct_mean": 91.18910291784056,
+      "welfare_pct_ci_low": 88.00429799877834,
+      "welfare_pct_ci_high": 94.01276797994707,
+      "revenue_pct_mean": 70.64001095087994,
+      "revenue_pct_ci_low": 66.53400131930923,
+      "revenue_pct_ci_high": 74.3846559575885,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "demand_crash_0.5x",
+      "mechanism": "LearnedAMA",
+      "welfare_pct_mean": 84.62589921005326,
+      "welfare_pct_ci_low": 75.328520257148,
+      "welfare_pct_ci_high": 91.38000728570391,
+      "revenue_pct_mean": 70.53254901163666,
+      "revenue_pct_ci_low": 61.473921945163134,
+      "revenue_pct_ci_high": 77.70998965552849,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "demand_surge_1.8x",
+      "mechanism": "VCG",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 75.91757771910713,
+      "revenue_pct_ci_low": 71.65180285186382,
+      "revenue_pct_ci_high": 80.4345831339297,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "demand_surge_1.8x",
+      "mechanism": "NearestVCG_Core",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 79.8029786119697,
+      "revenue_pct_ci_low": 75.76419446448921,
+      "revenue_pct_ci_high": 84.06879360315975,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "demand_surge_1.8x",
+      "mechanism": "VCG_Reserve_HGB",
+      "welfare_pct_mean": 99.96694196371689,
+      "welfare_pct_ci_low": 99.9140947798147,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 77.23753544277099,
+      "revenue_pct_ci_low": 72.74125874977021,
+      "revenue_pct_ci_high": 81.76454418171978,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "demand_surge_1.8x",
+      "mechanism": "LearnedAMA",
+      "welfare_pct_mean": 98.62520372406627,
+      "welfare_pct_ci_low": 97.52163516993961,
+      "welfare_pct_ci_high": 99.55198882813544,
+      "revenue_pct_mean": 77.46002828789631,
+      "revenue_pct_ci_low": 74.13053684662538,
+      "revenue_pct_ci_high": 80.71351368253019,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "ood_shock_2x_var",
+      "mechanism": "VCG",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 61.570659386842635,
+      "revenue_pct_ci_low": 54.77582882785956,
+      "revenue_pct_ci_high": 68.58496278433441,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "ood_shock_2x_var",
+      "mechanism": "NearestVCG_Core",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 68.43426356254945,
+      "revenue_pct_ci_low": 61.679791375906625,
+      "revenue_pct_ci_high": 75.58446158491964,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "ood_shock_2x_var",
+      "mechanism": "VCG_Reserve_HGB",
+      "welfare_pct_mean": 99.27954377851343,
+      "welfare_pct_ci_low": 98.32984731356527,
+      "welfare_pct_ci_high": 99.93522455232313,
+      "revenue_pct_mean": 62.037160767387896,
+      "revenue_pct_ci_low": 55.36075544643916,
+      "revenue_pct_ci_high": 68.73970928414856,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "ood_shock_2x_var",
+      "mechanism": "LearnedAMA",
+      "welfare_pct_mean": 98.17410412285314,
+      "welfare_pct_ci_low": 96.75923139488538,
+      "welfare_pct_ci_high": 99.3462562197741,
+      "revenue_pct_mean": 62.98356649172561,
+      "revenue_pct_ci_low": 56.1154928816873,
+      "revenue_pct_ci_high": 69.95370475678523,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "shift_to_substitutes",
+      "mechanism": "VCG",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 65.97558291466845,
+      "revenue_pct_ci_low": 60.612120925911434,
+      "revenue_pct_ci_high": 71.84968335393143,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "shift_to_substitutes",
+      "mechanism": "NearestVCG_Core",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 73.70990846337929,
+      "revenue_pct_ci_low": 69.92434256962183,
+      "revenue_pct_ci_high": 77.68577794454356,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "shift_to_substitutes",
+      "mechanism": "VCG_Reserve_HGB",
+      "welfare_pct_mean": 94.16904368449305,
+      "welfare_pct_ci_low": 91.87890694760206,
+      "welfare_pct_ci_high": 96.42848735912838,
+      "revenue_pct_mean": 70.89261769424664,
+      "revenue_pct_ci_low": 67.20259596294905,
+      "revenue_pct_ci_high": 74.66586496962614,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "shift_to_substitutes",
+      "mechanism": "LearnedAMA",
+      "welfare_pct_mean": 89.74035952153935,
+      "welfare_pct_ci_low": 85.9946908112964,
+      "welfare_pct_ci_high": 93.287349510035,
+      "revenue_pct_mean": 69.77951453058576,
+      "revenue_pct_ci_low": 65.90144596125667,
+      "revenue_pct_ci_high": 73.21791653590702,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "shift_to_complementarity",
+      "mechanism": "VCG",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 82.5368974300446,
+      "revenue_pct_ci_low": 77.16976507104697,
+      "revenue_pct_ci_high": 87.23252180674136,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "shift_to_complementarity",
+      "mechanism": "NearestVCG_Core",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 83.74961191200535,
+      "revenue_pct_ci_low": 78.17030538512886,
+      "revenue_pct_ci_high": 88.45610143327917,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "shift_to_complementarity",
+      "mechanism": "VCG_Reserve_HGB",
+      "welfare_pct_mean": 100.0,
+      "welfare_pct_ci_low": 100.0,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 82.63423446945437,
+      "revenue_pct_ci_low": 77.22430249624439,
+      "revenue_pct_ci_high": 87.32521338105305,
+      "zero_trade_pct": 0.0
+    },
+    {
+      "scenario": "shift_to_complementarity",
+      "mechanism": "LearnedAMA",
+      "welfare_pct_mean": 99.36281540271582,
+      "welfare_pct_ci_low": 98.34877144410274,
+      "welfare_pct_ci_high": 100.0,
+      "revenue_pct_mean": 84.0445035887335,
+      "revenue_pct_ci_low": 79.3180943517716,
+      "revenue_pct_ci_high": 88.27177563500312,
+      "zero_trade_pct": 0.0
+    }
+  ],
+  "ablations": [
+    {
+      "ablation_group": "core_rule",
+      "variant": "mrc",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 80.57373845852851,
+      "metric_primary_ci_low": 75.2693348617029,
+      "metric_primary_ci_high": 85.65817190618444,
+      "welfare_pct_mean": 100.0,
+      "secondary_metric_1": 0.6680003098686657,
+      "secondary_metric_2": 0.4138090935309061,
+      "secondary_metric_3": 0.75,
+      "secondary_metric_4": 113.1879991636799
+    },
+    {
+      "ablation_group": "core_rule",
+      "variant": "nearest_vcg",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 80.57373859639432,
+      "metric_primary_ci_low": 75.26933486170289,
+      "metric_primary_ci_high": 85.65817204405025,
+      "welfare_pct_mean": 100.0,
+      "secondary_metric_1": 0.5723449686419643,
+      "secondary_metric_2": 0.39308185464570494,
+      "secondary_metric_3": 0.8,
+      "secondary_metric_4": 113.48795392058712
+    },
+    {
+      "ablation_group": "core_rule",
+      "variant": "nearest_zero",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 80.57373866202548,
+      "metric_primary_ci_low": 75.269335273775,
+      "metric_primary_ci_high": 85.65817210970567,
+      "welfare_pct_mean": 100.0,
+      "secondary_metric_1": 0.7517646593698133,
+      "secondary_metric_2": 0.44649500477042003,
+      "secondary_metric_3": 0.8,
+      "secondary_metric_4": 111.4422500156833
+    },
+    {
+      "ablation_group": "core_rule",
+      "variant": "nearest_mid",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 80.57374096249555,
+      "metric_primary_ci_low": 75.26933734225001,
+      "metric_primary_ci_high": 85.65817439630005,
+      "welfare_pct_mean": 100.0,
+      "secondary_metric_1": 0.6187180033460876,
+      "secondary_metric_2": 0.3630946682992253,
+      "secondary_metric_3": 0.85,
+      "secondary_metric_4": 114.99398144931017
+    },
+    {
+      "ablation_group": "ama_ablation",
+      "variant": "VCG_baseline",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 76.85527220054531,
+      "metric_primary_ci_low": 71.80882431182799,
+      "metric_primary_ci_high": 82.11666014129466,
+      "welfare_pct_mean": 100.0,
+      "secondary_metric_1": 26.809523809523807,
+      "secondary_metric_2": 0.40973981758681893,
+      "secondary_metric_3": 0.0,
+      "secondary_metric_4": NaN
+    },
+    {
+      "ablation_group": "ama_ablation",
+      "variant": "AMA_WeightsOnly",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 77.82730004772614,
+      "metric_primary_ci_low": 74.83667231872509,
+      "metric_primary_ci_high": 81.07463036896313,
+      "welfare_pct_mean": 98.2126508105465,
+      "secondary_metric_1": 35.142857142857146,
+      "secondary_metric_2": 0.3210628460949375,
+      "secondary_metric_3": 0.3259288935572412,
+      "secondary_metric_4": 605.0754613980291
+    },
+    {
+      "ablation_group": "ama_ablation",
+      "variant": "AMA_ReservesOnly",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 76.95410973292215,
+      "metric_primary_ci_low": 73.04179561763733,
+      "metric_primary_ci_high": 81.11460131594359,
+      "welfare_pct_mean": 98.66714372975865,
+      "secondary_metric_1": 20.75,
+      "secondary_metric_2": 0.3996634771630557,
+      "secondary_metric_3": 0.0,
+      "secondary_metric_4": 608.6486721502637
+    },
+    {
+      "ablation_group": "ama_ablation",
+      "variant": "AMA_Full_Unreg_N6",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 76.8656823452292,
+      "metric_primary_ci_low": 72.98050951508169,
+      "metric_primary_ci_high": 81.0474860692549,
+      "welfare_pct_mean": 98.66714372975865,
+      "secondary_metric_1": 20.75,
+      "secondary_metric_2": 0.39674978782907677,
+      "secondary_metric_3": 0.0,
+      "secondary_metric_4": 581.4038051643178
+    },
+    {
+      "ablation_group": "ama_ablation",
+      "variant": "AMA_Full_Reg_N6",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 76.8656823452292,
+      "metric_primary_ci_low": 72.98050951508169,
+      "metric_primary_ci_high": 81.0474860692549,
+      "welfare_pct_mean": 98.66714372975865,
+      "secondary_metric_1": 20.75,
+      "secondary_metric_2": 0.39674978782907677,
+      "secondary_metric_3": 0.0,
+      "secondary_metric_4": 581.4038051643178
+    },
+    {
+      "ablation_group": "ama_ablation",
+      "variant": "AMA_Full_Unreg_N18",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 78.19749814459968,
+      "metric_primary_ci_low": 75.04504650759195,
+      "metric_primary_ci_high": 81.34148522611703,
+      "welfare_pct_mean": 97.12096244221212,
+      "secondary_metric_1": 25.75,
+      "secondary_metric_2": 0.3987890773145045,
+      "secondary_metric_3": 0.18017157782011559,
+      "secondary_metric_4": 632.1712489820738
+    },
+    {
+      "ablation_group": "ama_ablation",
+      "variant": "AMA_Full_Reg_N18",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 78.19749814459968,
+      "metric_primary_ci_low": 75.04504650759195,
+      "metric_primary_ci_high": 81.34148522611703,
+      "welfare_pct_mean": 97.12096244221212,
+      "secondary_metric_1": 25.75,
+      "secondary_metric_2": 0.3987890773145045,
+      "secondary_metric_3": 0.18017157782011559,
+      "secondary_metric_4": 632.1712489820738
+    },
+    {
+      "ablation_group": "ama_ablation",
+      "variant": "AMA_Full_HighReg_N18",
+      "metric_primary_name": "revenue_pct_welfare",
+      "metric_primary_mean": 78.19749814459968,
+      "metric_primary_ci_low": 75.04504650759195,
+      "metric_primary_ci_high": 81.34148522611703,
+      "welfare_pct_mean": 97.12096244221212,
+      "secondary_metric_1": 25.75,
+      "secondary_metric_2": 0.3987890773145045,
+      "secondary_metric_3": 0.18017157782011559,
+      "secondary_metric_4": 632.1712489820738
+    }
+  ]
+}
